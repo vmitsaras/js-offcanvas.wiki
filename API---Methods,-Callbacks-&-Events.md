@@ -1,0 +1,92 @@
+- [Methods](https://github.com/vmitsaras/js-offcanvas/wiki/_new#methods)
+- [Callbacks](https://github.com/vmitsaras/js-offcanvas/wiki/_new#callbacks)
+- [Events](https://github.com/vmitsaras/js-offcanvas/wiki/_new#events)
+- [Examples](https://github.com/vmitsaras/js-offcanvas/wiki/_new#examples)
+
+The offcanvas API offers a couple of methods to control the offcanvas and are publicly available to all active instances.
+
+```js
+var dataOffcanvas = $('#off-canvas').data('offcanvas-component');
+```
+## Methods
+#### `open`
+```js
+dataOffcanvas.open();
+```
+#### `close`
+```js
+dataOffcanvas.close();
+```
+#### `toggle`
+```js
+dataOffcanvas.toggle();
+```
+
+## Callbacks
+#### `onInit`
+Fires an event when offcanvas is initialized.
+```js
+dataOffcanvas.onInit = function() {
+    console.log(this);
+};
+```
+#### `onOpen`
+Fires an event when offcanvas is opened.
+```js
+dataOffcanvas.onOpen = function() {
+    console.log('Callback onOpen');
+};
+```
+#### `onClose `
+Fires an event when offcanvas is closed.
+```js
+dataOffcanvas.onClose  = function() {
+    console.log(this);
+};
+```
+
+## Events
+jQuery.offcanvas fires several events. Simply listen for them with the jQuery.on function. All events are namespaced with offcanvas.
+
+#### `beforecreate `
+Fires an event before the offcanvas is initialized.
+```js
+$( document ).on( "beforecreate.offcanvas", function( e ){
+	var dataOffcanvas = $( e.target ).data('offcanvas-component');
+	console.log(dataOffcanvas);
+	dataOffcanvas.onInit =  function() {
+		console.log(this);
+	};
+} );
+```
+#### `create `
+Fired once the Plugin is initialized.
+```js
+$( document ).on( "create.offcanvas", function( e ){ } );
+```
+#### `open `
+Fired when the `open` method is called.
+```js
+$( document ).on( "open.offcanvas", function( e ){ } );
+```
+#### `close `
+Fired when the `close` method is called.
+```js
+$( document ).on( "close.offcanvas", function( e ){ } );
+```
+#### `resizing `
+Fired when the window is resized.
+```js
+$( document ).on( "resizing.offcanvas", function( e ){ } );
+```
+#### `clicked `
+Fired when the trigger-btn is clicked.
+```js
+$( document ).on( "clicked.offcanvas-trigger", function( e ){
+    var dataBtnText = $( e.target ).text();
+    console.log(e.type + '.' + e.namespace + ': ' + dataBtnText);
+} );
+```  
+***
+
+## Examples
