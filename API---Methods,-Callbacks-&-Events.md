@@ -1,7 +1,7 @@
-- [Methods](https://github.com/vmitsaras/js-offcanvas/wiki/_new#methods)
-- [Callbacks](https://github.com/vmitsaras/js-offcanvas/wiki/_new#callbacks)
-- [Events](https://github.com/vmitsaras/js-offcanvas/wiki/_new#events)
-- [Examples](https://github.com/vmitsaras/js-offcanvas/wiki/_new#examples)
+- [Methods](#methods)
+- [Callbacks](#callbacks)
+- [Events](#events)
+- [Examples](#examples)
 
 The offcanvas API offers a couple of methods to control the offcanvas and are publicly available to all active instances.
 
