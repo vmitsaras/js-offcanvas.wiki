@@ -90,3 +90,33 @@ $( document ).on( "clicked.offcanvas-trigger", function( e ){
 ***
 
 ## Examples
+
+```js
+  $( document ).on( "beforecreate.offcanvas", function( e ){
+    var $offcanvas = $( e.target ),
+        dataOffcanvas= $offcanvas.data('offcanvas-component');
+
+    function close() {
+     dataOffcanvas.close();
+    }
+
+    $offcanvas.on('click', 'button.js-close', close);
+}); 
+
+// Open js-offcanvas on Pageload
+ $( '.js-offcanvas' ).on( "create.offcanvas", function( e ){
+    var dataOffcanvas = $(this).data('offcanvas-component');
+    setTimeout(function(){
+      dataOffcanvas.open();
+    }, 400);
+  });
+
+// Send Event to Google Analytics
+ $( document ).on( "open.offcanvas", function( e ){
+    var dataOffcanvasID = $( e.target ).attr('id');
+      if (typeof(ga) == 'function') {
+        ga('send', 'event', 'Offcanvas opened', 'click', dataOffcanvasID);
+      }
+  });
+
+```
