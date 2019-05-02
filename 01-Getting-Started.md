@@ -17,8 +17,8 @@ Include the `.css` and `.js` files in your site.
     <aside id="offCanvas"></aside>
 ```
 ## Initialize
-- Initialize with JS
-- Initialize with HTML
+- [Initialize with JS](https://github.com/vmitsaras/js-offcanvas/wiki/01-Getting-Started#initialize-with-js)
+- [Initialize with html](https://github.com/vmitsaras/js-offcanvas/wiki/01-Getting-Started#initialize-with-html)
 
 ### Initialize with JS
 ```js
