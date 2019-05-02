@@ -47,6 +47,15 @@ dataOffcanvas.onClose  = function() {
 
 ## Events
 jQuery.offcanvas fires several events. Simply listen for them with the jQuery.on function. All events are namespaced with offcanvas.
+```js   
+$('.js-offcanvas')
+.on( "create.offcanvas", function( e ){ } )
+.on( "open.offcanvas", function( e ){ } )
+.on( "opening.offcanvas", function( e ){ } )
+.on( "close.offcanvas", function( e ){ } )
+.on( "closing.offcanvas", function( e ){ } )
+.on( "resizing.offcanvas", function( e ){ } );
+   ```
 
 #### `beforecreate `
 Fires an event before the offcanvas is initialized.
